@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.login-box{
+    width:430px ;
+    min-height: 280px;
+    /* border:1px solid; */
+    
+    margin: 30px auto 0;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px #c5bdbd;
+    padding: 40px 50px;
+    text-align: center;
+    line-height: 40px;
+}
+.login-box h1{
+    font-size: 36px;
+}
+form> input{
+width: 100%;
+padding: 10px;
+border-radius: 5px;
+margin: 20px 0;
+font-size: 18px;
+border: 1px solid gray;
+outline: none;
+}
+form> p{
+    display: flex;
+    justify-content: space-between;
+    
+}
+ a{
+color: blue;
+font-weight: 700;
+text-decoration: none;
+}
+button{
+    width: 100%;
+    padding: 15px 0;
+    font-size: 18px;
+    border: none;
+    background-color: skyblue;
+    color: white;
+    font-weight: 400px;
+    border-radius:5px ;
+    margin: 20px;
+}
